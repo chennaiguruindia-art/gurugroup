@@ -21,8 +21,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="../style.css?v=4">
-    <link rel="stylesheet" href="aboutus.css?v=3">
+    <link rel="stylesheet" href="../style.css?v=8">
+    <link rel="stylesheet" href="aboutus.css?v=99">
     <!-- Fonts for the Chairman's Message section (display + signature) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link
@@ -30,10 +30,10 @@
         rel="stylesheet">
     <script src="https://code.jquery.com/jquery-3.6.4.js" integrity="sha256-a9jBBRygX1Bh5lt8GZjXDzyOB+bWve9EiO7tROUtj/"
         crossorigin="anonymous"></script>
-    <script defer src="../js/navbar.js?v=3"></script>
+    <script defer src="../js/navbar.js?v=8"></script>
     <script defer src="../js/script.js"></script>
 
-    <!-- Chairman's Message section styles (scoped with .cm- prefix, safe to move into aboutus.css) -->
+    <!-- Chairman's Message section styles (scoped with .cm- prefix, safe to move into aboutus.css?v=99) -->
     <style>
         .cm-title {
             font-family: 'Fraunces', serif;
@@ -458,6 +458,13 @@
 
     <div class="about-container">
 
+        <!-- Guru Group Emblem -->
+        <div style="display:flex;justify-content:center;align-items:center;padding:34px 16px 12px;">
+            <div style="width:min(360px,86vw);aspect-ratio:1/1;border-radius:50%;overflow:hidden;background:#ffffff;box-shadow:0 22px 54px rgba(5,63,51,0.16);border:4px solid #ffffff;">
+                <img src="../assets/guru-emblem.jpg" alt="Guru Living Assets — An Integrated Corporate Green Infrastructure Enterprise" style="width:100%;height:100%;object-fit:contain;display:block;" loading="lazy">
+            </div>
+        </div>
+
         <!-- Founders -->
         <section class="founders">
             <span class="about-eyebrow"><i class="fa-solid fa-user-tie"></i>Leadership</span>
@@ -484,7 +491,7 @@
                 <div class="col-md-5 text-center">
                     <div class="cm-photo-card">
                         <div class="cm-portrait-wrap">
-                            <img src="../assets/gallery/MD.png" alt="Rajesh Gurusamy - Chairman & Managing Director">
+                            <img src="../assets/MD (1).webp" alt="Rajesh Gurusamy - Chairman & Managing Director">
                         </div>
                         <div class="cm-name">Rajesh Gurusamy</div>
                         <span class="cm-role-badge"><i class="fa-solid fa-crown"></i> Chairman &amp; Managing
@@ -493,7 +500,7 @@
                         <div class="cm-connector"></div>
 
                         <div class="cm-agr-logo">
-                            <img src="../assets/AGR.jpeg" alt="AGR Group">
+                            <img src="../assets/AGR (1).webp" alt="AGR Group">
                         </div>
                     </div>
                 </div>
@@ -538,7 +545,7 @@
             <div class="ceo-inner">
                 <div class="ceo-photo">
                     <div class="ceo-portrait-wrap">
-                        <img loading="lazy" src="../assets/gallery/CEO.png"
+                        <img loading="lazy" src="../assets/gallery/CEO.webp"
                             alt="Anitha Rajesah - Executive Director &amp; CEO">
                     </div>
                 </div>
@@ -559,7 +566,7 @@
             <div class="company-about">
                 <div class="company-logo">
 
-                    <img loading="lazy" class="certificate" src="../assets/guru.png">
+                    <img loading="lazy" class="certificate" src="../assets/Logo_1.webp">
                 </div>
                 <div class="company-about-content">
                     <p># GURU INTEGRATED SERVICES INDIA PVT. LTD.</p>
@@ -707,7 +714,7 @@
                     <div class="timeline-dot future-dot"></div>
                     <div class="timeline-content">
                         <span class="timeline-year future-year">FUTURE</span>
-                        <h4><i class="fa-solid fa-rocket"></i> India's Leading Green Infrastructure Company</h4>
+                        <h4><i class="fa-solid fa-rocket"></i>Integrated Corporate Green Infrastructure Enterprise</h4>
                         <p>Building a sustainable future through innovation, technology, and green excellence across
                             India and beyond.</p>
                     </div>
@@ -761,75 +768,70 @@
     </div>
 
     <!-- Footer -->
-    <footer class="footer-corp">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-4">
-                    <img alt="guru integrated services" loading="lazy" src="../assets/guru.png" height="48"
-                        class="mb-3">
-                    <p class="small text-white-50 mb-3">We are an ISO certified integrated facility management
-                        company, dedicated to providing exceptional landscaping, horticulture, and property services
-                        across India.</p>
-                    <div class="d-flex gap-2">
-                        <a target="_blank" href="https://www.facebook.com/gurugroupofcompanies" class="social-icon-corp"
-                            aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a target="_blank" href="https://www.instagram.com/guru_integrated_services/"
-                            class="social-icon-corp" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a target="_blank" href="https://www.youtube.com/@GuruIndia-b8e" class="social-icon-corp"
-                            aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+        <footer class="footer-biophilic">
+        <div class="g-container">
+            <div class="footer-cols-grid">
+                <div class="footer-brand-col">
+                    <img alt="Guru Integrated Services" loading="lazy" src="../assets/Logo.webp" class="footer-brand-logo">
+                    <p class="footer-statement-sub">We are an ISO certified integrated facility management company, dedicated to providing exceptional landscaping, horticulture, and property services across India.</p>
+                    <div class="footer-social-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/gurugroupofcompanies" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/guru_integrated_services/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@GuruIndia-b8e" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://wa.me/+919176512434" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
                     </div>
                 </div>
-                <div class="col-6 col-lg-2">
-                    <h6 class="text-white fw-bold mb-3">Quick Links</h6>
-                    <ul class="list-unstyled small">
-                        <li class="mb-2"><a href="../index.html" class="text-white-50 text-decoration-none">Home</a>
-                        </li>
-                        <li class="mb-2"><a href="../who-we-are/aboutus.html"
-                                class="text-white-50 text-decoration-none">Who We Are</a></li>
-                        <li class="mb-2"><a href="../services/services.html"
-                                class="text-white-50 text-decoration-none">Our Services</a></li>
-                        <li class="mb-2"><a href="../clients/clients.html"
-                                class="text-white-50 text-decoration-none">Clients</a></li>
-                        <li class="mb-2"><a href="../gallery/gallery.html"
-                                class="text-white-50 text-decoration-none">Gallery</a></li>
-                        <li class="mb-2"><a href="../career/career.html"
-                                class="text-white-50 text-decoration-none">Career</a></li>
-                        <li class="mb-2"><a href="../contact/contact.html"
-                                class="text-white-50 text-decoration-none">Contact Us</a></li>
+
+                <div>
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-col-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../who-we-are/aboutus.html">Who We Are</a></li>
+                        <li><a href="../services/services.html">Our Services</a></li>
+                        <li><a href="../clients/clients.html">Clients</a></li>
+                        <li><a href="../gallery/gallery.html">Gallery</a></li>
+                        <li><a href="../career/career.html">Career</a></li>
+                        <li><a href="../contact/contact.html">Contact Us</a></li>
                     </ul>
                 </div>
-                <div class="col-6 col-lg-3">
-                    <h6 class="text-white fw-bold mb-3">Our Services</h6>
-                    <ul class="list-unstyled small">
-                        <li class="mb-2"><a href="../services/services.html?view=horticulture-section"
-                                class="text-white-50 text-decoration-none">HortiDot</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=evdot-section"
-                                class="text-white-50 text-decoration-none">EVDot</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=sol-section"
-                                class="text-white-50 text-decoration-none">SolarDot</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=pest-section"
-                                class="text-white-50 text-decoration-none">Pest Control Services</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=tools-section"
-                                class="text-white-50 text-decoration-none">Tools &amp; Equipment</a></li>
+
+                <div>
+                    <h4 class="footer-col-title">Our Services</h4>
+                    <ul class="footer-col-links">
+                        <li><a href="../services/services.html?view=horticulture-section">HortiDot</a></li>
+                        <li><a href="../services/services.html?view=sol-section">SolarDot</a></li>
+                        <li><a href="../services/services.html?view=evdot-section">EVDot</a></li>
+                        <li><a href="../services/services.html?view=pest-section">Pest Control Services</a></li>
+                        <li><a href="../services/services.html?view=tools-section">Tools &amp; Equipment</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-3">
-                    <h6 class="text-white fw-bold mb-3">Working Hours</h6>
-                    <div class="d-flex align-items-center gap-2 mb-2 text-white-50 small"><i
-                            class="fa-regular fa-clock text-warning"></i>Mon - Sat: 09:30 - 19:30</div>
-                    <div class="d-flex align-items-center gap-2 mb-3 text-white-50 small"><i
-                            class="fa-solid fa-calendar-check text-warning"></i>Sunday: Closed</div>
-                    <div class="d-flex align-items-center gap-3 p-3 rounded-3"
-                        style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);">
-                        <i class="fa-solid fa-headset fs-2 text-warning"></i>
-                        <div><span class="text-white-50 small d-block">Toll-Free Helpline</span><strong><a
-                                    class="footer-tel" href="tel:18001232434">1800 123 2434</a></strong></div>
+
+                <div>
+                    <h4 class="footer-col-title">Working Hours</h4>
+                    <div class="footer-hours-list">
+                        <div class="footer-hours-item">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>Mon - Sat: 09:30 - 19:30</span>
+                        </div>
+                        <div class="footer-hours-item">
+                            <i class="fa-regular fa-calendar"></i>
+                            <span>Sunday: Closed</span>
+                        </div>
                     </div>
+                    <a class="footer-helpline-box" href="tel:18001232434">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>
+                            <span class="footer-helpline-label">Toll-Free Helpline</span>
+                            <span class="footer-helpline-number">1800 123 2434</span>
+                        </span>
+                    </a>
                 </div>
             </div>
-            <div class="border-top border-white border-opacity-10 mt-5 pt-4 text-center">
-                <p class="small text-white-50 mb-0">Copyright &copy; 2011 Guru Integrated Services India Pvt Ltd. All
-                    Rights Reserved.</p>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom-center">
+                <p class="footer-copy">Copyright &copy; 2011 Guru Integrated Services India Pvt Ltd. All Rights Reserved.</p>
             </div>
         </div>
     </footer>

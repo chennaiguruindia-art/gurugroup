@@ -167,3 +167,56 @@ function initNavbar() {
 
 document.addEventListener('DOMContentLoaded', initNavbar);
 document.addEventListener('navbar:ready', initNavbar);
+
+// Shared floating WhatsApp widget for all pages
+function initWhatsAppWidget() {
+  if (document.querySelector('.whatsapp_chatbot_container')) return;
+
+  const path = window.location.pathname.replace(/\\/g, '/').toLowerCase();
+  const inSubfolder = /\/(services|contact|clients|gallery|who-we-are|career)\//.test(path);
+  const assets = inSubfolder ? '../assets/' : 'assets/';
+
+  const wrapper = document.createElement('div');
+  wrapper.className = 'whatsapp_chatbot_container';
+  wrapper.innerHTML =
+    `<div class="whatsapp_chatbox" style="display:none;">` +
+    `<div class="whatsapp_header" style="background:#053f33;">` +
+    `<div class="whatsapp_profile_img"><img src="${assets}wa_logo.webp" width="100%" alt="Guru WhatsApp"></div>` +
+    `<div class="whatsapp_profile_name"><p>Guru Integrated Services</p></div>` +
+    `<div class="wa_close"><i class="fa-solid fa-chevron-down"></i></div>` +
+    `</div>` +
+    `<div class="whatsapp_body">` +
+    `<div class="text_box"><p>Hi! How can we assist you today?</p><span>Online</span></div>` +
+    `<div class="whatsapp_send">` +
+    `<input type="text" id="whatsapp_input" placeholder="Type a message...">` +
+    `<button id="wa_send" type="button" style="background:#053f33;" aria-label="Send message"><img src="${assets}wa_send.webp" width="15" alt="Send"></button>` +
+    `</div></div></div>` +
+    `<div class="whatsapp_logo" aria-label="Open WhatsApp chat">` +
+    `<i class="fa-brands fa-whatsapp" style="font-size:30px;color:#ffffff;"></i>` +
+    `</div>`;
+
+  document.body.appendChild(wrapper);
+
+  const box = wrapper.querySelector('.whatsapp_chatbox');
+  const toggle = wrapper.querySelector('.whatsapp_logo');
+  const close = wrapper.querySelector('.wa_close');
+  const input = wrapper.querySelector('#whatsapp_input');
+  const send = wrapper.querySelector('#wa_send');
+
+  function toggleBox() {
+    box.style.display = box.style.display === 'none' ? 'block' : 'none';
+  }
+
+  toggle.addEventListener('click', toggleBox);
+  close.addEventListener('click', toggleBox);
+  send.addEventListener('click', () => {
+    const msg = encodeURIComponent((input.value || '').trim());
+    window.open('https://wa.me/+919176512434?text=' + msg, '_blank');
+    input.value = '';
+  });
+  input.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') send.click();
+  });
+}
+
+document.addEventListener('DOMContentLoaded', initWhatsAppWidget);

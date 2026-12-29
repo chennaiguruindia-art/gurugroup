@@ -5,648 +5,570 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="./assets/guru.png">
-    <meta name="description" content="Facility Management Services, Horticulture, Pest Management, HR Services">
-    <title>Guru Integrated Services India Pvt Ltd</title>
+    <meta name="description" content="Guru Integrated Services India Pvt Ltd — Biophilic design, horticulture, landscaping, solar energy, EV charging, pest management and integrated facility services across India.">
+    <title>Guru Integrated Services India Pvt Ltd | Transforming Spaces Into Living Assets</title>
     <meta name="keywords"
-        content="Horticulture, Garden Design, Plant Care, Landscaping, Garden Maintenance, Garden Planning, Organic Gardening, Garden Supplies, Garden Tools, Irrigation Systems, Greenhouse Gardening, Composting, Landscape Architecture, Garden Lighting, Garden Pests, Garden Diseases, Hydroponics, Garden Consultancy, Garden Education, Garden Therapy, gurugroup, guru integrated services, rajesh gurusamy">
-    <meta name="author" content="T.Rithish Abinav">
+        content="Horticulture, Biophilic Design, Corporate Landscaping, Garden Design, Plant Care, Green Walls, SolarDot, EVDot, Pest Control, Facility Management, Guru Integrated Services, Guru Group">
+    <meta name="author" content="Guru Integrated Services India Pvt Ltd">
+
+    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe"
         crossorigin="anonymous"></script>
+
+    <!-- Fonts: Editorial Serif + Geometric Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=4">
-    <link rel="stylesheet" href="home.css?v=3">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="home.css?v=5">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Scripts -->
     <script src="https://code.jquery.com/jquery-3.6.4.js"
         integrity="sha256-a9jBBRygX1Bh5lt8GZjXDzyOB+bWve9EiO7tROUtj/E=" crossorigin="anonymous"></script>
-    <script defer src="js/navbar.js?v=3"></script>
+    <script defer src="js/navbar.js?v=8"></script>
     <script defer src="js/script.js"></script>
-    <script defer src="counter.js"></script>
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "http://www.gurugroup.co.in/index.html"},
-        {"@type": "ListItem", "position": 2, "name": "About Us", "item": "http://www.gurugroup.co.in/who-we-are/aboutus.html"},
-        {"@type": "ListItem", "position": 3, "name": "Our Services", "item": "http://www.gurugroup.co.in/services/services.html"},
-        {"@type": "ListItem", "position": 4, "name": "Contact us", "item": "http://www.gurugroup.co.in/contact/contact.html"}
-      ]
+      "@type": "Organization",
+      "name": "Guru Integrated Services India Pvt Ltd",
+      "url": "http://www.gurugroup.co.in/",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-1800-123-2434",
+        "contactType": "customer service",
+        "areaServed": "IN"
+      }
     }
     </script>
 </head>
 
 <body>
-    <script>
-        AOS.init({
-            disable: function () {
-                return window.innerWidth < 992;
-            },
-            once: true
-        });
-    </script>
     <div id="tophere"></div>
-
     <div id="site-navbar"></div>
 
-    <!-- Hero -->
-    <section class="hero-section position-relative overflow-hidden">
-        <div id="heroCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+    <!-- ============ HERO (Full Viewport 100vh) ============ -->
+    <section class="hero-biophilic" aria-label="Featured showcase">
+        <div id="heroCarousel" class="carousel slide carousel-fade h-100" data-bs-ride="carousel" data-bs-interval="5500">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
             <div class="carousel-inner h-100">
                 <div class="carousel-item active h-100">
                     <picture>
-                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner1.png">
-                        <img src="assets/banners/newbanner1.jpg" class="w-100 h-100 object-fit-cover"
-                            alt="Guru Integrated Services banner">
+                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner1.webp">
+                        <img src="assets/banners/newbanner1.webp" alt="Guru Integrated Services corporate landscaping">
                     </picture>
                 </div>
                 <div class="carousel-item h-100">
                     <picture>
-                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner2.png">
-                        <img src="assets/banners/newbanner2.jpg" class="w-100 h-100 object-fit-cover"
-                            alt="Landscape design">
+                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner2.webp">
+                        <img src="assets/banners/newbanner2.webp" alt="Biophilic landscape design">
                     </picture>
                 </div>
                 <div class="carousel-item h-100">
                     <picture>
-                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner3.png">
-                        <img src="assets/banners/newbanner3.jpg" class="w-100 h-100 object-fit-cover"
-                            alt="Garden services">
+                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner3.webp">
+                        <img src="assets/banners/newbanner3.webp" alt="Modern garden and green wall solutions">
                     </picture>
                 </div>
                 <div class="carousel-item h-100">
                     <picture>
-                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner4.png">
-                        <img src="assets/banners/newbanner4.jpg" class="w-100 h-100 object-fit-cover"
-                            alt="Garden services">
+                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner5.webp">
+                        <img src="assets/banners/newbanner5.webp" alt="Horticulture and sustainable facility care">
                     </picture>
                 </div>
-                <div class="carousel-item h-100">
-                    <picture>
-                        <source media="(max-width: 768px)" srcset="assets/banners/mobile_banner5.png">
-                        <img src="assets/banners/newbanner5.jpg" class="w-100 h-100 object-fit-cover"
-                            alt="Horticulture services">
-                    </picture>
-                </div>
-
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-            </button>
         </div>
-        <div class="hero-overlay-corp">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-6">
-                        <!-- <span class="hero-badge-corp"><i class="fa-solid fa-award me-2"></i>Premium Integrated Facility
-                            Services</span>
-                        <h1 class="hero-title-corp">Transforming Spaces Into <span class="text-warning">Living
-                                Assets</span></h1>
-                        <strong>
-                            <p class="hero-subtitle-corp">India's Green Transformation Partner</p>
-                        </strong> -->
-                        <div class="d-flex flex-wrap gap-3">
-                            <a href="./contact/contact.html" class="btn btn-primary-corp">Get In Touch <i
-                                    class="fa-solid fa-arrow-right ms-2"></i></a>
-                            <a href="./services/services.html" class="btn btn-outline-corp">Explore Services</a>
-                        </div>
+
+        <div class="hero-scrim">
+            <div class="g-container">
+                <div class="hero-content">
+                    
+                    <h1 class="hero-title">Bringing Life into<br>Living Assets.</h1>
+                    <p class="hero-subtitle">We partner with modern enterprises, campuses and luxury spaces to design, build and sustain enduring green infrastructure across India.</p>
+                    <div class="hero-actions">
+                        <a href="services/services.html" class="hero-btn-primary">Explore Solutions <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        <a href="contact/contact.html" class="btn-leaf-outline">Contact Us</a>
                     </div>
                 </div>
             </div>
         </div>
+
+        <a href="#about-intro" class="hero-scroll-cue" aria-label="Scroll to explore">
+            Scroll
+            <span></span>
+        </a>
     </section>
 
-    <!-- Value Cards -->
-    <!-- <section class="section-padding bg-white">
-        <div class="container">
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-4" data-aos="fade-up">
-                    <div class="card border-0 shadow-sm h-100 value-card-corp">
-                        <div class="overflow-hidden"><img alt="Our Goal" loading="lazy" src="assets/goal.jpg"
-                                class="card-img-top value-card-img"></div>
-                        <div class="card-body p-4">
-                            <div class="value-icon"><i class="fa-solid fa-bullseye"></i></div>
-                            <h5 class="fw-bold mb-2">Goal</h5>
-                            <p class="text-muted small mb-0">Exceed customer expectations by utilizing the space
-                                provided with all aspects of aesthetic landscaping.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="card border-0 shadow-sm h-100 value-card-corp">
-                        <div class="overflow-hidden"><img alt="Mission and Vision" loading="lazy"
-                                src="assets/mission.jpg" class="card-img-top value-card-img"></div>
-                        <div class="card-body p-4">
-                            <div class="value-icon"><i class="fa-solid fa-eye"></i></div>
-                            <h5 class="fw-bold mb-2">Mission &amp; Vision</h5>
-                            <p class="text-muted small mb-0">To design and build your property into a creative garden
-                                that inspires — one that breathes life and beauty.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="card border-0 shadow-sm h-100 value-card-corp">
-                        <div class="overflow-hidden"><img alt="Our Philosophy" loading="lazy" src="assets/vission.jpg"
-                                class="card-img-top value-card-img"></div>
-                        <div class="card-body p-4">
-                            <div class="value-icon"><i class="fa-solid fa-seedling"></i></div>
-                            <h5 class="fw-bold mb-2">Philosophy</h5>
-                            <p class="text-muted small mb-0">Incorporation of Land, Vision &amp; Passion in every
-                                project we undertake.</p>
-                        </div>
-                    </div>
-                </div>
+    <!-- ============ SECTION 1: ABOUT / BRAND INTRO ============ -->
+    <section class="about-biophilic" id="about-intro">
+        <div class="g-container">
+            <div class="about-headline-wrap">
+                <h2 class="word-reveal-heading" id="revealHeading">
+                    Curating Sustainable Green Infrastructure &amp; Integrated Services for Modern Enterprises
+                </h2>
             </div>
-        </div>
-    </section> -->
 
-    <!-- Vision & Mission -->
-    <section class="section-padding bg-light">
-        <div class="container">
-            <div class="row g-4 align-items-stretch">
-                <div class="col-lg-5" data-aos="fade-right">
-                    <div class="vision-card h-100">
-                        <div class="d-inline-flex align-items-center justify-content-center mb-3"
-                            style="width:56px;height:56px;background:rgba(255,255,255,0.15);border-radius:14px;font-size:24px;color:var(--accent);">
-                            <i class="fa-solid fa-eye"></i>
-                        </div>
-                        <span class="badge  bg-opacity-15 text-white mb-2">Our Vision</span>
-                        <h3 class="text-white fw-bold mb-3">To become India's leading Green Asset Management &amp; Smart
-                            Green Infrastructure Company</h3>
-                        <p class="text-white-50 mb-0">Transforming properties and public spaces into sustainable,
-                            high-value green assets.</p>
-                    </div>
-                </div>
-                <div class="col-lg-2 d-flex align-items-center justify-content-center" data-aos="zoom-in">
-                    <div class="d-flex flex-lg-column align-items-center gap-2">
-                        <div class="vr-line d-none d-lg-block"></div>
-                        <div class="divider-icon"><i class="fa-solid fa-leaf"></i></div>
-                        <div class="vr-line d-none d-lg-block"></div>
-                        <div class="hr-line d-lg-none"></div>
-                    </div>
-                </div>
-                <div class="col-lg-5" data-aos="fade-left">
-                    <div class="mission-card h-100">
-                        <div class="d-inline-flex align-items-center justify-content-center mb-3"
-                            style="width:56px;height:56px;background:rgba(255,255,255,0.15);border-radius:14px;font-size:24px;color:var(--accent);">
-                            <i class="fa-solid fa-bullseye"></i>
-                        </div>
-                        <span class="badge bg-opacity-15 text-white mb-2">Our Mission</span>
-                        <h3 class="text-white fw-bold mb-3">India's Green Transformation Partner</h3>
-                        <ul class="list-unstyled text-white-50 mb-0">
-                            <li class="mb-2"><i class="fa-solid fa-check-circle text-warning me-2"></i>Create employment
-                                for 1M+ people across India</li>
-                            <li class="mb-2"><i class="fa-solid fa-check-circle text-warning me-2"></i>Support
-                                corporate, commercial, residential &amp; government sectors</li>
-                            <li class="mb-2"><i class="fa-solid fa-check-circle text-warning me-2"></i>Promote renewable
-                                energy &amp; sustainable landscaping</li>
-                            <li class="mb-2"><i class="fa-solid fa-check-circle text-warning me-2"></i>Deliver
-                                end-to-end Design, Execution, Automation &amp; AMC</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+            <div class="about-grid">
+                <div class="about-left-col g-reveal">
+                    <svg class="leaf-watermark" viewBox="0 0 280 280" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M140 140C140 72 88 24 20 24C20 92 68 140 140 140Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M140 140C140 72 192 24 260 24C260 92 212 140 140 140Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M140 140C140 208 88 256 20 256C20 188 68 140 140 140Z" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M140 140C140 208 192 256 260 256C260 188 212 140 140 140Z" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
 
-    <!-- Landscape For Living -->
-    <section class="section-padding bg-white">
-        <div class="container">
-            <div class="text-center mb-5">
-                <span class="section-tag-corp">What We Offer</span>
-                <h2 class="fw-bold mb-2">Landscape For Living</h2>
-                <p class="text-muted">Crafting outdoor spaces that blend beauty, sustainability, and functionality</p>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-3 col-md-6" data-aos="fade-up">
-                    <div class="feature-card text-center p-4">
-                        <div class="feature-icon mx-auto mb-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
-                                <path
-                                    d="M21 1.99658C6 1.99658 4 15.9966 3 21.9966C3.66667 21.9966 4.33275 21.9966 4.99824 21.9966C5.66421 18.6635 7.33146 16.8301 10 16.4966C14 15.9966 17 12.4966 18 9.49658L16.5 8.49658C16.8333 8.16325 17.1667 7.82992 17.5 7.49658C18.5 6.49658 19.5042 4.99658 21 1.99658Z"
-                                    fill="var(--primary)"></path>
+                    <div>
+                        <a href="who-we-are/aboutus.html" class="btn-leaf-dark">
+                            Learn More
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M7 17L17 7M17 7H8M17 7V16"/>
                             </svg>
+                        </a>
+                        <div class="about-badges-row mt-4">
+                            <span class="about-mini-badge">23+ Years Experience</span>
+                            <span class="about-mini-badge">Pan India Presence</span>
+                            <span class="about-mini-badge">24/7 Helpline</span>
                         </div>
-                        <h6 class="fw-bold mb-2">Customized Design</h6>
-                        <p class="small text-muted mb-0">We aim to identify the perfect landscape design suiting our
-                            Client's home, taste and lifestyle.</p>
                     </div>
                 </div>
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-card text-center p-4">
-                        <div class="feature-icon mx-auto mb-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
-                                <path
-                                    d="M12 1L20.2169 2.82598C20.6745 2.92766 21 3.33347 21 3.80217V13.7889C21 15.795 19.9974 17.6684 18.3282 18.7812L12 23L5.6718 18.7812C4.00261 17.6684 3 15.795 3 13.7889V3.80217C3 3.33347 3.32553 2.92766 3.78307 2.82598L12 1ZM16.4524 8.22183L11.5019 13.1709L8.67421 10.3431L7.25999 11.7574L11.5026 16L17.8666 9.63604L16.4524 8.22183Z"
-                                    fill="var(--primary)"></path>
-                            </svg>
-                        </div>
-                        <h6 class="fw-bold mb-2">High Quality Material</h6>
-                        <p class="small text-muted mb-0">Our Priority is to maintain a well-balanced relationship with
-                            the environment using premium materials.</p>
+
+                <div class="about-right-col g-reveal">
+                    <div class="about-photo-frame">
+                        <img src="assets/gallery/projects/lanscape9.webp" loading="lazy" alt="Lush corporate landscape curated by Guru Integrated Services">
                     </div>
-                </div>
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-card text-center p-4">
-                        <div class="feature-icon mx-auto mb-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
-                                <path
-                                    d="M20.998 3V5C20.998 8.86599 17.864 12 13.998 12H12.998V13H17.998V20C17.998 21.1046 17.1026 22 15.998 22H7.99805C6.89348 22 5.99805 21.1046 5.99805 20V13H10.998V10C10.998 6.13401 14.1321 3 17.998 3H20.998ZM5.49805 2C8.02667 2 10.263 3.25136 11.6216 5.1686C10.6026 6.51084 9.99805 8.18482 9.99805 10V11H9.49805C5.35591 11 1.99805 7.64214 1.99805 3.5V2H5.49805Z"
-                                    fill="var(--primary)"></path>
-                            </svg>
-                        </div>
-                        <h6 class="fw-bold mb-2">Innovative Planning</h6>
-                        <p class="small text-muted mb-0">Our services come with innovative and customized planning to
-                            provide our clients with utmost satisfaction.</p>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-card text-center p-4">
-                        <div class="feature-icon mx-auto mb-3">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32">
-                                <path
-                                    d="M5.32894 3.27158C6.56203 2.8332 7.99181 3.10749 8.97878 4.09446C9.96603 5.08171 10.2402 6.51202 9.80129 7.74535L20.646 18.5902L18.5247 20.7115L7.67887 9.86709C6.44578 10.3055 5.016 10.0312 4.02903 9.04421C3.04178 8.05696 2.76761 6.62665 3.20652 5.39332L5.44325 7.63C6.02903 8.21578 6.97878 8.21578 7.56457 7.63C8.15035 7.04421 8.15035 6.09446 7.56457 5.50868L5.32894 3.27158ZM15.6963 5.15512L18.8783 3.38736L20.2925 4.80157L18.5247 7.98355L16.757 8.3371L14.6356 10.4584L13.2214 9.04421L15.3427 6.92289L15.6963 5.15512ZM8.62523 12.9333L10.7465 15.0546L5.7968 20.0044C5.21101 20.5902 4.26127 20.5902 3.67548 20.0044C3.12415 19.453 3.09172 18.5793 3.57819 17.99L3.67548 17.883L8.62523 12.9333Z"
-                                    fill="var(--primary)"></path>
-                            </svg>
-                        </div>
-                        <h6 class="fw-bold mb-2">Professional Landscape</h6>
-                        <p class="small text-muted mb-0">Our team of professionals work with you closely in creating
-                            your dream of an extensive living area.</p>
+                    <h3 class="about-subhead">Reconnecting People &times; Nature</h3>
+                    <div class="about-narrative">
+                        <p>At Guru Integrated Services, we believe <span class="g-lime">Nature is Essential to Human Performance.</span> For over two decades, we have transformed commercial campuses, hospitality landmarks and residential communities into living, breathing environments.</p>
+                        <p>By integrating <span class="g-lime">biophilic design, clean solar energy, EV mobility</span> and ISO-certified facility care, we help organisations elevate how people <span class="g-lime">think, feel and perform</span> every day.</p>
+                        <p>Our vision is to stand as India’s trusted Green Asset Management partner — delivering end-to-end Design, Execution, Automation and Long-Term AMC with uncompromising quality.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Our Promise -->
-    <section class="section-padding bg-light">
-        <div class="container">
-            <div class="text-center mb-5">
-                <span class="section-tag-corp">Our Promise</span>
-                <h2 class="fw-bold mb-2">We Give the Best to Our Clients</h2>
-                <p class="text-muted">End-to-end perfect landscape solutions</p>
+    <!-- ============ SECTION 2: INTEGRATED APPROACH & SERVICES ============ -->
+    <section class="approach-section" id="solutions">
+        <div class="g-container">
+            <div class="approach-header g-reveal">
+                <div class="approach-header-text">
+                    <span class="g-eyebrow">What We Do</span>
+                    <h2>Our Integrated Approach</h2>
+                </div>
+                <p>Five specialized divisions engineered to transform and maintain modern built environments with ISO-certified precision.</p>
             </div>
-            <div class="row g-4 justify-content-center">
-                <div class="col-6 col-md-3">
-                    <div class="promise-card text-center p-4"><img src="assets/icons8-plant-48.png" width="48"
-                            alt="Softscape">
-                        <p class="fw-bold mb-0 mt-2">50% Softscape</p>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3">
-                    <div class="promise-card text-center p-4"><img src="assets/icons8-resort-66.png" width="48"
-                            alt="Hardscape">
-                        <p class="fw-bold mb-0 mt-2">50% Hardscape</p>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3">
-                    <div class="promise-card text-center p-4"><img src="assets/icons8-team-50.png" width="48"
-                            alt="Expert Teams">
-                        <p class="fw-bold mb-0 mt-2">Expert Teams</p>
-                    </div>
-                </div>
-                <div class="col-6 col-md-3">
-                    <div class="promise-card text-center p-4"><img src="assets/icons8-tick-32.png" width="44"
-                            alt="Assured Maintenance">
-                        <p class="fw-bold mb-0 mt-2">Assured Maintenance</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Stats -->
-    <section class="section-padding bg-primary-corp text-white">
-        <div class="container">
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-5" data-aos="zoom-in">
-                    <div class="d-flex align-items-center gap-4 p-4 rounded-4 bg-white bg-opacity-10">
-                        <div class="d-flex align-items-center justify-content-center"
-                            style="width:60px;height:60px;background:rgba(255,255,255,0.15);border-radius:14px;font-size:26px;color:var(--accent);flex-shrink:0;">
-                            <i class="fa-solid fa-people-group"></i>
-                        </div>
-                        <div>
-                            <span class="fw-bold" style="font-size:32px;">15000</span>
-                            <p class="text-white-50 mb-0">Satisfied Clients</p>
-                        </div>
+            <div class="approach-cards-grid">
+                <a class="approach-card g-reveal" href="services/services.html?view=horticulture-section">
+                    <div class="approach-card-media contain-img">
+                        <img src="assets/gallery/icon/hartidot.webp" loading="lazy" alt="HortiDot landscaping and plant care">
                     </div>
-                </div>
-                <div class="col-md-5" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="d-flex align-items-center gap-4 p-4 rounded-4 bg-white bg-opacity-10">
-                        <div class="d-flex align-items-center justify-content-center"
-                            style="width:60px;height:60px;background:rgba(255,255,255,0.15);border-radius:14px;font-size:26px;color:var(--accent);flex-shrink:0;">
-                            <i class="fa-solid fa-user-tie"></i>
-                        </div>
-                        <div>
-                            <span class="fw-bold" style="font-size:32px;">150+</span>
-                            <p class="text-white-50 mb-0">Trained Professionals</p>
-                        </div>
+                    <div class="approach-card-body">
+                        <span class="approach-card-cat">Horticulture</span>
+                        <h3>HortiDot</h3>
+                        <p>Garden &amp; landscape design, living green walls, terrace gardens and assured annual maintenance.</p>
+                        <span class="leaf-arrow-pill" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
+                </a>
 
-    <!-- Services Overview -->
-    <section class="section-padding bg-white">
-        <div class="container">
-            <div class="text-center mb-5">
-                <span class="section-tag-corp">What We Do</span>
-                <h2 class="fw-bold mb-2">Our Services</h2>
-                <p class="text-muted">Five integrated service lines delivered with ISO-certified quality across India</p>
-            </div>
-            <div class="svc-grid">
-                <a class="svc-card svc-green" data-aos="fade-up" href="services/services.html?view=horticulture-section">
-                    <div class="svc-icon"><img src="assets/gallery/icon/hartidot.jpg" alt="HortiDot logo"></div>
-                    <h5>HortiDot</h5>
-                    <span class="svc-tag">Horticulture Services</span>
-                    <p>Garden &amp; landscape design, green walls, terrace gardens and long-term AMC — green spaces, delivered and maintained.</p>
-                    <span class="svc-link">Explore HortiDot <i class="fa-solid fa-arrow-right"></i></span>
+                <a class="approach-card g-reveal" href="services/services.html?view=sol-section">
+                    <div class="approach-card-media contain-img">
+                        <img src="assets/gallery/icon/solardot.webp" loading="lazy" alt="SolarDot clean energy">
+                    </div>
+                    <div class="approach-card-body">
+                        <span class="approach-card-cat">Clean Energy</span>
+                        <h3>SolarDot</h3>
+                        <p>Rooftop solar EPC, BESS, solar pumps and O&amp;M powering enterprises sustainably.</p>
+                        <span class="leaf-arrow-pill" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
                 </a>
-                <a class="svc-card svc-sky" data-aos="fade-up" data-aos-delay="100" href="services/services.html?view=evdot-section">
-                    <div class="svc-icon"><img src="assets/gallery/icon/evdot.jpg" alt="EVDot logo"></div>
-                    <h5>EVDot</h5>
-                    <span class="svc-tag">EV Charging Solutions</span>
-                    <p>Smart, safe and future-ready EV charging for homes, workplaces, fleets and public spaces.</p>
-                    <span class="svc-link">Explore EVDot <i class="fa-solid fa-arrow-right"></i></span>
+
+                <a class="approach-card g-reveal" href="services/services.html?view=evdot-section">
+                    <div class="approach-card-media contain-img">
+                        <img src="assets/gallery/icon/evdot.webp" loading="lazy" alt="EVDot charging solutions">
+                    </div>
+                    <div class="approach-card-body">
+                        <span class="approach-card-cat">EV Mobility</span>
+                        <h3>EVDot</h3>
+                        <p>Smart, safe and scalable EV charging infrastructure for workplaces, fleets and public spaces.</p>
+                        <span class="leaf-arrow-pill" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
                 </a>
-                <a class="svc-card svc-amber" data-aos="fade-up" data-aos-delay="200" href="services/services.html?view=sol-section">
-                    <div class="svc-icon"><img src="assets/gallery/icon/solardot.jpg" alt="SolarDot logo"></div>
-                    <h5>SolarDot</h5>
-                    <span class="svc-tag">Solar Energy</span>
-                    <p>Rooftop solar EPC, BESS, pumps and O&amp;M — powering the future sustainably with PM Surya Ghar support.</p>
-                    <span class="svc-link">Explore SolarDot <i class="fa-solid fa-arrow-right"></i></span>
+
+                <a class="approach-card g-reveal" href="services/services.html?view=pest-section">
+                    <div class="approach-card-media contain-img">
+                        <img src="assets/gallery/icon/pest_control.webp" loading="lazy" alt="Pest Control services">
+                    </div>
+                    <div class="approach-card-body">
+                        <span class="approach-card-cat">Hygiene</span>
+                        <h3>Pest Control</h3>
+                        <p>Hygienic, odourless and compliant pest management for offices, hotels and healthcare.</p>
+                        <span class="leaf-arrow-pill" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
                 </a>
-                <a class="svc-card svc-red" data-aos="fade-up" data-aos-delay="300" href="services/services.html?view=pest-section">
-                    <div class="svc-icon"><img src="assets/gallery/icon/pest_control.png" alt="Pest Control logo"></div>
-                    <h5>Pest Control</h5>
-                    <span class="svc-tag">Pest Management</span>
-                    <p>Hygienic, odourless and hassle-free treatments for hotels, hospitals, offices and homes.</p>
-                    <span class="svc-link">Explore Pest Control <i class="fa-solid fa-arrow-right"></i></span>
-                </a>
-                <a class="svc-card svc-slate" data-aos="fade-up" data-aos-delay="400" href="services/services.html?view=tools-section">
-                    <div class="svc-icon"><img src="assets/gallery/icon/tools.png" alt="Tools & Equipment logo"></div>
-                    <h5>Tools &amp; Equipment</h5>
-                    <span class="svc-tag">Professional Equipment</span>
-                    <p>Outdoor power equipment and hand tools — brush cutters, tillers, augers, sprayers and more.</p>
-                    <span class="svc-link">Explore Tools <i class="fa-solid fa-arrow-right"></i></span>
+
+                <a class="approach-card g-reveal" href="services/services.html?view=tools-section">
+                    <div class="approach-card-media contain-img">
+                        <img src="assets/gallery/icon/tools.webp" loading="lazy" alt="Tools and equipment">
+                    </div>
+                    <div class="approach-card-body">
+                        <span class="approach-card-cat">Equipment</span>
+                        <h3>Tools</h3>
+                        <p>Professional outdoor power tools, brush cutters, tillers, augers and sprayers.</p>
+                        <span class="leaf-arrow-pill" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
                 </a>
             </div>
+        </div>
 
-            <div class="cred-strip">
-                <span class="cred-chip"><i class="fa-solid fa-microchip"></i>Advance Technology &amp; Latest Concept</span>
-                <span class="cred-chip"><i class="fa-solid fa-award"></i>Expertise Over 20 Years</span>
-                <span class="cred-chip"><i class="fa-solid fa-users"></i>15K+ Clients</span>
-                <span class="cred-chip"><i class="fa-solid fa-map-location-dot"></i>Pan India Presence</span>
-                <span class="cred-chip"><i class="fa-solid fa-industry"></i>Across Industries</span>
-                <span class="cred-chip"><i class="fa-solid fa-headset"></i>24/7 Helpline</span>
-                <span class="cred-chip"><i class="fa-solid fa-flask"></i>Training Center &amp; R&amp;D</span>
-                <span class="cred-chip"><i class="fa-solid fa-certificate"></i>ISO 45001:2018 Certified</span>
+        <!-- Infinite Lime-Green Leaf Marquee -->
+        <div class="leaf-marquee lime" aria-hidden="true">
+            <div class="leaf-marquee-track" id="limeLeafTrack"></div>
+        </div>
+    </section>
+
+    <!-- ============ SECTION 3: OUR WORK / SECTORS ============ -->
+    <section class="work-section" id="our-work">
+        <div class="g-container">
+            <div class="work-header g-reveal">
+                <div>
+                    <span class="g-eyebrow">Sectors We Serve</span>
+                    <h2>Our Work</h2>
+                </div>
+                <a href="gallery/gallery.html" class="inspire-link">Explore Full Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="work-sectors-grid">
+                <a href="gallery/gallery.html" class="sector-card g-reveal">
+                    <div class="sector-card-img">
+                        <img src="assets/gallery/projects/lanscape3.webp" loading="lazy" alt="Workspaces and corporate offices">
+                    </div>
+                    <h3>Workspaces &amp; Corporate Offices</h3>
+                </a>
+
+                <a href="gallery/gallery.html" class="sector-card g-reveal">
+                    <div class="sector-card-img">
+                        <img src="assets/gallery/projects/lanscape4.webp" loading="lazy" alt="Luxury residences and villas">
+                    </div>
+                    <h3>Luxury Residences &amp; Villas</h3>
+                </a>
+
+                <a href="gallery/gallery.html" class="sector-card g-reveal">
+                    <div class="sector-card-img">
+                        <img src="assets/gallery/projects/lanscape5.webp" loading="lazy" alt="Hospitality and leisure">
+                    </div>
+                    <h3>Hospitality &amp; Leisure</h3>
+                </a>
+
+                <a href="gallery/gallery.html" class="sector-card g-reveal">
+                    <div class="sector-card-img">
+                        <img src="assets/gallery/projects/lanscape6.webp" loading="lazy" alt="Retail and experience spaces">
+                    </div>
+                    <h3>Retail &amp; Experience Spaces</h3>
+                </a>
+
+                <a href="gallery/gallery.html" class="sector-card g-reveal">
+                    <div class="sector-card-img">
+                        <img src="assets/gallery/projects/lanscape7.webp" loading="lazy" alt="Healthcare and wellness spaces">
+                    </div>
+                    <h3>Healthcare &amp; Wellness</h3>
+                </a>
+
+                <a href="gallery/gallery.html" class="sector-card g-reveal">
+                    <div class="sector-card-img">
+                        <img src="assets/gallery/projects/lanscape8.webp" loading="lazy" alt="Educational institutions and public spaces">
+                    </div>
+                    <h3>Educational &amp; Public Spaces</h3>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- CTA -->
-    <section class="section-padding">
-        <div class="container">
-            <div class="cta-card text-center p-5">
-                <div class="d-inline-flex align-items-center justify-content-center mb-3"
-                    style="width:64px;height:64px;background:rgba(255,255,255,0.15);border-radius:16px;font-size:28px;color:var(--accent);">
-                    <i class="fa-solid fa-building"></i>
-                </div>
-                <h3 class="text-white fw-bold mb-3">Our Other Services</h3>
-                <p class="text-white-50 mb-4 mx-auto" style="max-width:600px;">Discover our comprehensive property
-                    management services designed to optimize your real estate investments. Our expert team handles
-                    tenant screening, rent collection, property maintenance, and more.</p>
-                <a href="http://www.guruindia.in/" target="_blank" class="btn btn-light-corp">Visit Guru India <i
-                        class="fa-solid fa-arrow-right ms-2"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Why Choose Us -->
-    <section class="section-padding bg-light">
-        <div class="container">
-            <div class="row g-5 align-items-center">
-                <div class="col-lg-6" data-aos="fade-right">
-                    <span class="section-tag-corp">Why Choose Us</span>
-                    <h2 class="fw-bold mb-3">From Designing to Completion</h2>
-                    <p class="text-muted">We study your garden space thoroughly, taking into account all your
-                        requirements. Based on this data we design and prepare estimation for the proposed
-                        garden/landscape. We execute with the best quality materials, plants, and lawn materials —
-                        designing and building artificial gardens for both indoor and outdoor spaces.</p>
-                </div>
-                <div class="col-lg-6" data-aos="fade-left">
-                    <div class="row g-3">
-                        <div class="col-4">
-                            <div class="counter-card text-center p-3">
-                                <h3 class="fw-bold counter mb-1" data-target="20000">0</h3>
-                                <p class="small text-muted mb-0">Happy Clients</p>
-                            </div>
-                        </div>
-                        <div class="col-4">
-                            <div class="counter-card text-center p-3">
-                                <h3 class="fw-bold counter mb-1" data-target="800">0</h3>
-                                <p class="small text-muted mb-0">Projects</p>
-                            </div>
-                        </div>
-                        <div class="col-4">
-                            <div class="counter-card text-center p-3">
-                                <h3 class="fw-bold counter mb-1" data-target="1090">0</h3>
-                                <p class="small text-muted mb-0">Trees Planted</p>
-                            </div>
-                        </div>
-                        <div class="col-4">
-                            <div class="counter-card text-center p-3">
-                                <h3 class="fw-bold counter mb-1" data-target="23">0</h3>
-                                <p class="small text-muted mb-0">Years of Exp</p>
-                            </div>
-                        </div>
-                        <div class="col-4">
-                            <div class="counter-card text-center p-3">
-                                <h3 class="fw-bold counter mb-1" data-target="400">0</h3>
-                                <p class="small text-muted mb-0">Professionals</p>
-                            </div>
-                        </div>
-                        <div class="col-4">
-                            <div class="counter-card text-center p-3">
-                                <h3 class="fw-bold counter mb-1" data-target="6">6+</h3>
-                                <p class="small text-muted mb-0">Awards</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Clients -->
-    <section class="section-padding clients-section-corp text-white">
-        <div class="container position-relative" style="z-index:1;">
-            <div class="text-center mb-5">
-                <span class="section-tag-corp light">Trusted By</span>
-                <h2 class="fw-bold text-white mb-0">Our Clients</h2>
-            </div>
-            <div class="clients-scroll">
-                <div class="clients-track">
-                    <div class="client-logo"><img alt="Alliance Group" loading="lazy"
-                            src="assets/clients/Alliance Group.png"></div>
-                    <div class="client-logo"><img alt="Nexus Malls" loading="lazy" src="assets/clients/nexus.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Fairfield by Marriott" loading="lazy"
-                            src="assets/clients/Fairfield by Marriott.png"></div>
-                    <div class="client-logo"><img alt="VR Chennai" loading="lazy" src="assets/clients/vr-che1A.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Lemon Tree Hotels" loading="lazy" src="assets/clients/lth1.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Larsen & Toubro" loading="lazy" src="assets/clients/LnT1.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Orion Mall" loading="lazy" src="assets/clients/orion1B.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Inorbit Mall" loading="lazy" src="assets/clients/inorbit1A.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Embassy Group" loading="lazy"
-                            src="assets/clients/Embassy Group.png"></div>
-                    <div class="client-logo"><img alt="Prestige Group" loading="lazy"
-                            src="assets/clients/Prestige Group.png"></div>
-                    <div class="client-logo"><img alt="Brigade Group" loading="lazy" src="assets/clients/brigade1.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Mantri" loading="lazy" src="assets/clients/mantri1.jpg"></div>
-                    <div class="client-logo"><img alt="DLF" loading="lazy" src="assets/clients/dlf_logo.jpg"></div>
-                    <div class="client-logo"><img alt="DLF Cybercity" loading="lazy"
-                            src="assets/clients/cyber_city_logo.jpg"></div>
-                    <div class="client-logo"><img alt="Cushman & Wakefield" loading="lazy"
-                            src="assets/clients/cushman_logo.jpg"></div>
-                    <div class="client-logo"><img alt="CBRE" loading="lazy" src="assets/clients/cbre_logo.jpg"></div>
-                    <div class="client-logo"><img alt="HAL" loading="lazy" src="assets/clients/HAL-LOGO1.jpg"></div>
-                    <div class="client-logo"><img alt="Hyundai" loading="lazy" src="assets/clients/Hyundai.jpg"></div>
-                    <div class="client-logo"><img alt="Welcomhotel" loading="lazy" src="assets/clients/Welcomhotel.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Alliance Group" loading="lazy"
-                            src="assets/clients/Alliance Group.png"></div>
-                    <div class="client-logo"><img alt="Nexus Malls" loading="lazy" src="assets/clients/nexus.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Fairfield by Marriott" loading="lazy"
-                            src="assets/clients/Fairfield by Marriott.png"></div>
-                    <div class="client-logo"><img alt="VR Chennai" loading="lazy" src="assets/clients/vr-che1A.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Lemon Tree Hotels" loading="lazy" src="assets/clients/lth1.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Larsen & Toubro" loading="lazy" src="assets/clients/LnT1.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Orion Mall" loading="lazy" src="assets/clients/orion1B.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Inorbit Mall" loading="lazy" src="assets/clients/inorbit1A.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Embassy Group" loading="lazy"
-                            src="assets/clients/Embassy Group.png"></div>
-                    <div class="client-logo"><img alt="Prestige Group" loading="lazy"
-                            src="assets/clients/Prestige Group.png"></div>
-                    <div class="client-logo"><img alt="Brigade Group" loading="lazy" src="assets/clients/brigade1.jpg">
-                    </div>
-                    <div class="client-logo"><img alt="Mantri" loading="lazy" src="assets/clients/mantri1.jpg"></div>
-                </div>
-            </div>
-            <div class="text-center mt-4"><a href="clients/clients.html" class="btn btn-light-corp">View More Clients <i
-                        class="fa-solid fa-arrow-right ms-2"></i></a></div>
-        </div>
-    </section>
-
-    <br><br>
-
-    <!-- Footer -->
-    <footer class="footer-corp">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-4">
-                    <img alt="guru integrated services" loading="lazy" src="assets/guru.png" height="48" class="mb-3">
-                    <p class="small text-white-50 mb-3">We are an ISO certified integrated facility management
-                        company, dedicated to providing exceptional landscaping, horticulture, and property services
-                        across India.</p>
-                    <div class="d-flex gap-2">
-                        <a target="_blank"
-                            href="https://www.facebook.com/gurugroupofcompanies"
-                            class="social-icon-corp" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                        <a target="_blank" href="https://www.instagram.com/guru_integrated_services/"
-                            class="social-icon-corp" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                        <a target="_blank" href="https://www.youtube.com/@GuruIndia-b8e" class="social-icon-corp"
-                            aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-                    </div>
-                </div>
-                <div class="col-6 col-lg-2">
-                    <h6 class="text-white fw-bold mb-3">Quick Links</h6>
-                    <ul class="list-unstyled small">
-                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
-                        <li class="mb-2"><a href="who-we-are/aboutus.html"
-                                class="text-white-50 text-decoration-none">Who We Are</a></li>
-                        <li class="mb-2"><a href="services/services.html" class="text-white-50 text-decoration-none">Our
-                                Services</a></li>
-                        <li class="mb-2"><a href="clients/clients.html"
-                                class="text-white-50 text-decoration-none">Clients</a></li>
-                        <li class="mb-2"><a href="gallery/gallery.html"
-                                class="text-white-50 text-decoration-none">Gallery</a></li>
-                        <li class="mb-2"><a href="career/career.html"
-                                class="text-white-50 text-decoration-none">Career</a></li>
-                        <li class="mb-2"><a href="contact/contact.html"
-                                class="text-white-50 text-decoration-none">Contact Us</a></li>
+    <!-- ============ SECTION 4: KINETIC PROCESS & IMPACT ============ -->
+    <section class="we-section">
+        <div class="g-container">
+            <div class="we-grid">
+                <div class="we-left g-reveal">
+                    <span class="we-prefix">We</span>
+                    <ul class="we-verbs" id="weVerbs">
+                        <li class="we-verb active" data-step="0">visit<span>.</span></li>
+                        <li class="we-verb" data-step="1">understand<span>.</span></li>
+                        <li class="we-verb" data-step="2">innovate<span>.</span></li>
+                        <li class="we-verb" data-step="3">maintain<span>.</span></li>
                     </ul>
                 </div>
-                <div class="col-6 col-lg-3">
-                    <h6 class="text-white fw-bold mb-3">Our Services</h6>
-                    <ul class="list-unstyled small">
-                        <li class="mb-2"><a href="../services/services.html?view=horticulture-section"
-                                class="text-white-50 text-decoration-none">HortiDot</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=evdot-section"
-                                class="text-white-50 text-decoration-none">EVDot</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=sol-section"
-                                class="text-white-50 text-decoration-none">SolarDot</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=pest-section"
-                                class="text-white-50 text-decoration-none">Pest Control Services</a></li>
-                        <li class="mb-2"><a href="../services/services.html?view=tools-section"
-                                class="text-white-50 text-decoration-none">Tools &amp; Equipment</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h6 class="text-white fw-bold mb-3">Working Hours</h6>
-                    <div class="d-flex align-items-center gap-2 mb-2 text-white-50 small"><i
-                            class="fa-regular fa-clock text-warning"></i>Mon - Sat: 09:30 - 19:30</div>
-                    <div class="d-flex align-items-center gap-2 mb-3 text-white-50 small"><i
-                            class="fa-solid fa-calendar-check text-warning"></i>Sunday: Closed</div>
-                    <div class="d-flex align-items-center gap-3 p-3 rounded-3"
-                        style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);">
-                        <i class="fa-solid fa-headset fs-2 text-warning"></i>
-                        <div>
-                            <span class="text-white-50 small d-block">Toll-Free Helpline</span>
-                            <strong><a class="footer-tel" href="tel:18001232434">1800 123 2434</a></strong>
-                        </div>
+
+                <div class="we-right g-reveal" id="weCopies">
+                    <div class="we-copy active" data-step="0">
+                        <h4>On-Site Assessment</h4>
+                        <p>We explore every property thoroughly — evaluating architecture, microclimate, lighting, foot traffic and utility needs to map out its living potential.</p>
+                    </div>
+                    <div class="we-copy" data-step="1">
+                        <h4>Strategic Alignment</h4>
+                        <p>We learn how your space works and feels, aligning softscape, hardscape, sustainability goals and operational budgets into a cohesive master plan.</p>
+                    </div>
+                    <div class="we-copy" data-step="2">
+                        <h4>From Concept to Reality</h4>
+                        <p>Our engineers, horticulturists and design specialists execute with premium materials, smart irrigation, clean solar and precision craftsmanship.</p>
+                    </div>
+                    <div class="we-copy" data-step="3">
+                        <h4>Lifecycle Stewardship</h4>
+                        <p>We nurture your green and facility assets year-round with trained on-site teams, ISO-certified processes and proactive annual maintenance.</p>
                     </div>
                 </div>
             </div>
-            <div class="border-top border-white border-opacity-10 mt-5 pt-4 text-center">
-                <p class="small text-white-50 mb-0">Copyright &copy; 2011 Guru Integrated Services India Pvt Ltd. All
-                    Rights Reserved.</p>
+
+            <div class="impact-strip g-reveal">
+                <div class="impact-item">
+                    <h3 class="counter" data-target="20000">20000+</h3>
+                    <p>Happy Clients</p>
+                </div>
+                <div class="impact-item">
+                    <h3 class="counter" data-target="800">800+</h3>
+                    <p>Projects Delivered</p>
+                </div>
+                <div class="impact-item">
+                    <h3 class="counter" data-target="23">23+</h3>
+                    <p>Years of Expertise</p>
+                </div>
+                <div class="impact-item">
+                    <h3 class="counter" data-target="400">400+</h3>
+                    <p>Trained Professionals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SECTION 5: DESIGN INSPIRATION BENTO ============ -->
+    <section class="inspire-section">
+        <div class="g-container">
+            <div class="inspire-grid">
+                <div class="inspire-col-left g-reveal">
+                    <a href="gallery/gallery.html" class="inspire-photo inspire-sm">
+                        <img src="assets/Projects/Horti/l2.webp" loading="lazy" alt="Biophilic lounge interior inspiration">
+                    </a>
+                    <a href="gallery/gallery.html" class="inspire-photo inspire-sm">
+                        <img src="assets/Projects/Landscape/lanscape4.webp" loading="lazy" alt="Natural botanical courtyard idea">
+                    </a>
+                    <div class="inspire-leaf-mark" aria-hidden="true">
+                        <svg viewBox="0 0 80 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M40 44C40 20 22 4 4 4C4 28 20 44 40 44Z" fill="currentColor"/>
+                            <path d="M40 44C40 20 58 4 76 4C76 28 60 44 40 44Z" fill="currentColor" opacity="0.55"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <a href="gallery/gallery.html" class="inspire-photo inspire-tall g-reveal">
+                    <img src="assets/Projects/Horti/l1.webp" loading="lazy" alt="Architectural landscape showcase">
+                </a>
+
+                <div class="inspire-col-right g-reveal">
+                    <div class="inspire-heading-box">
+                        <span class="g-eyebrow">Curated Aesthetics</span>
+                        <h2>Design Inspiration</h2>
+                        <p>Discover serene courtyards, vertical green walls, rooftop retreats and contemporary corporate landscapes crafted by our teams.</p>
+                        <a href="gallery/gallery.html" class="inspire-link">View Gallery <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="inspire-right-photos">
+                        <a href="gallery/gallery.html" class="inspire-photo">
+                            <img src="assets/Projects/Horti/l3.webp" loading="lazy" alt="Modern green wall concept">
+                        </a>
+                        <a href="gallery/gallery.html" class="inspire-photo">
+                            <img src="assets/Projects/Horti/l4.webp" loading="lazy" alt="Indoor garden sanctuary">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SECTION 6: ENTERPRISE CLIENTS ============ -->
+    <section class="clients-biophilic">
+        <div class="g-container">
+            <div class="clients-head g-reveal">
+                <div>
+                    <span class="g-eyebrow">Trusted Partners</span>
+                    <h2>Enterprise Clients</h2>
+                </div>
+                <a href="clients/clients.html" class="btn-leaf-dark">
+                    View All Clients
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path d="M7 17L17 7M17 7H8M17 7V16"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="clients-scroll">
+            <div class="clients-track">
+                <div class="client-logo-clean"><img alt="Alliance Group" loading="lazy" src="assets/clients/Alliance Group.webp"></div>
+                <div class="client-logo-clean"><img alt="Nexus Malls" loading="lazy" src="assets/clients/nexus.webp"></div>
+                <div class="client-logo-clean"><img alt="Fairfield by Marriott" loading="lazy" src="assets/clients/Fairfield by Marriott.webp"></div>
+                <div class="client-logo-clean"><img alt="VR Chennai" loading="lazy" src="assets/clients/vr-che1A.webp"></div>
+                <div class="client-logo-clean"><img alt="Lemon Tree Hotels" loading="lazy" src="assets/clients/lth1.webp"></div>
+                <div class="client-logo-clean"><img alt="Larsen & Toubro" loading="lazy" src="assets/clients/LnT1.webp"></div>
+                <div class="client-logo-clean"><img alt="Orion Mall" loading="lazy" src="assets/clients/orion1B.webp"></div>
+                <div class="client-logo-clean"><img alt="Inorbit Mall" loading="lazy" src="assets/clients/inorbit1A.webp"></div>
+                <div class="client-logo-clean"><img alt="Embassy Group" loading="lazy" src="assets/clients/Embassy Group.webp"></div>
+                <div class="client-logo-clean"><img alt="Prestige Group" loading="lazy" src="assets/clients/Prestige Group.webp"></div>
+                <div class="client-logo-clean"><img alt="Brigade Group" loading="lazy" src="assets/clients/brigade1.webp"></div>
+                <div class="client-logo-clean"><img alt="DLF" loading="lazy" src="assets/clients/dlf_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="DLF Cybercity" loading="lazy" src="assets/clients/cyber_city_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="Cushman & Wakefield" loading="lazy" src="assets/clients/cushman_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="CBRE" loading="lazy" src="assets/clients/cbre_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="HAL" loading="lazy" src="assets/clients/HAL-LOGO1.webp"></div>
+                <div class="client-logo-clean"><img alt="Hyundai" loading="lazy" src="assets/clients/Hyundai.webp"></div>
+                <div class="client-logo-clean"><img alt="Welcomhotel" loading="lazy" src="assets/clients/Welcomhotel.webp"></div>
+                <!-- Duplicate for seamless loop -->
+                <div class="client-logo-clean"><img alt="Alliance Group" loading="lazy" src="assets/clients/Alliance Group.webp"></div>
+                <div class="client-logo-clean"><img alt="Nexus Malls" loading="lazy" src="assets/clients/nexus.webp"></div>
+                <div class="client-logo-clean"><img alt="Fairfield by Marriott" loading="lazy" src="assets/clients/Fairfield by Marriott.webp"></div>
+                <div class="client-logo-clean"><img alt="VR Chennai" loading="lazy" src="assets/clients/vr-che1A.webp"></div>
+                <div class="client-logo-clean"><img alt="Lemon Tree Hotels" loading="lazy" src="assets/clients/lth1.webp"></div>
+                <div class="client-logo-clean"><img alt="Larsen & Toubro" loading="lazy" src="assets/clients/LnT1.webp"></div>
+                <div class="client-logo-clean"><img alt="Orion Mall" loading="lazy" src="assets/clients/orion1B.webp"></div>
+                <div class="client-logo-clean"><img alt="Inorbit Mall" loading="lazy" src="assets/clients/inorbit1A.webp"></div>
+                <div class="client-logo-clean"><img alt="Embassy Group" loading="lazy" src="assets/clients/Embassy Group.webp"></div>
+                <div class="client-logo-clean"><img alt="Prestige Group" loading="lazy" src="assets/clients/Prestige Group.webp"></div>
+                <div class="client-logo-clean"><img alt="Brigade Group" loading="lazy" src="assets/clients/brigade1.webp"></div>
+                <div class="client-logo-clean"><img alt="DLF" loading="lazy" src="assets/clients/dlf_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="DLF Cybercity" loading="lazy" src="assets/clients/cyber_city_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="Cushman & Wakefield" loading="lazy" src="assets/clients/cushman_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="CBRE" loading="lazy" src="assets/clients/cbre_logo.webp"></div>
+                <div class="client-logo-clean"><img alt="HAL" loading="lazy" src="assets/clients/HAL-LOGO1.webp"></div>
+                <div class="client-logo-clean"><img alt="Hyundai" loading="lazy" src="assets/clients/Hyundai.webp"></div>
+                <div class="client-logo-clean"><img alt="Welcomhotel" loading="lazy" src="assets/clients/Welcomhotel.webp"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SECTION 7: LEAD CAPTURE FORM ============ -->
+    <section class="contact-lead-section" id="contact-section">
+        <div class="g-container">
+            <div class="contact-lead-grid">
+                <div class="contact-lead-left g-reveal">
+                    <span class="g-eyebrow">Start A Conversation</span>
+                    <h2>Let’s bring living excellence to your space</h2>
+                    <p>Whether you are planning a corporate campus landscape, solar installation, EV charging hub or ongoing facility AMC — our team responds within one business day.</p>
+                    <div class="contact-direct-meta">
+                        <a href="tel:18001232434"><i class="fa-solid fa-headset me-2"></i>1800 123 2434 (Toll-Free)</a>
+                        <a href="tel:+919003145222"><i class="fa-solid fa-phone me-2"></i>+91 90031 45222</a>
+                        <a href="mailto:care@gurugroup.co.in"><i class="fa-solid fa-envelope me-2"></i>care@gurugroup.co.in</a>
+                    </div>
+                </div>
+
+                <div class="g-reveal">
+                    <form action="https://formsubmit.co/chennaiguruindia@gmail.com" method="POST">
+                        <div class="biophilic-form-row">
+                            <input type="text" name="Name" class="biophilic-input" placeholder="Full Name*" required maxlength="60">
+                            <input type="email" name="Email" class="biophilic-input" placeholder="Email*" required>
+                            <input type="tel" name="Phone Number" class="biophilic-input" placeholder="Phone Number*" required maxlength="25">
+                            <input type="text" name="City" class="biophilic-input" placeholder="City*" required maxlength="40">
+                        </div>
+                        <textarea name="Message" class="biophilic-textarea" placeholder="Tell us about your project or requirement*" required maxlength="500"></textarea>
+                        <input type="hidden" name="_template" value="box">
+                        <button type="submit" class="btn-submit-biophilic">
+                            Submit <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Dark-Green Leaf Marquee -->
+    <div class="leaf-marquee dark" aria-hidden="true">
+        <div class="leaf-marquee-track" id="darkLeafTrack"></div>
+    </div>
+
+    <!-- ============ EDITORIAL CORPORATE FOOTER ============ -->
+    <footer class="footer-biophilic">
+        <div class="g-container">
+            <div class="footer-cols-grid">
+                <div class="footer-brand-col">
+                    <img alt="Guru Integrated Services" loading="lazy" src="assets/Logo.webp" class="footer-brand-logo">
+                    <p class="footer-statement-sub">We are an ISO certified integrated facility management company, dedicated to providing exceptional landscaping, horticulture, and property services across India.</p>
+                    <div class="footer-social-links">
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.facebook.com/gurugroupofcompanies" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/guru_integrated_services/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@GuruIndia-b8e" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a target="_blank" rel="noopener noreferrer" href="https://wa.me/+919176512434" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Quick Links</h4>
+                    <ul class="footer-col-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="who-we-are/aboutus.html">Who We Are</a></li>
+                        <li><a href="services/services.html">Our Services</a></li>
+                        <li><a href="clients/clients.html">Clients</a></li>
+                        <li><a href="gallery/gallery.html">Gallery</a></li>
+                        <li><a href="career/career.html">Career</a></li>
+                        <li><a href="contact/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Our Services</h4>
+                    <ul class="footer-col-links">
+                        <li><a href="services/services.html?view=horticulture-section">HortiDot</a></li>
+                        <li><a href="services/services.html?view=sol-section">SolarDot</a></li>
+                        <li><a href="services/services.html?view=evdot-section">EVDot</a></li>
+                        <li><a href="services/services.html?view=pest-section">Pest Control Services</a></li>
+                        <li><a href="services/services.html?view=tools-section">Tools &amp; Equipment</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Working Hours</h4>
+                    <div class="footer-hours-list">
+                        <div class="footer-hours-item">
+                            <i class="fa-regular fa-clock"></i>
+                            <span>Mon - Sat: 09:30 - 19:30</span>
+                        </div>
+                        <div class="footer-hours-item">
+                            <i class="fa-regular fa-calendar"></i>
+                            <span>Sunday: Closed</span>
+                        </div>
+                    </div>
+                    <a class="footer-helpline-box" href="tel:18001232434">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>
+                            <span class="footer-helpline-label">Toll-Free Helpline</span>
+                            <span class="footer-helpline-number">1800 123 2434</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="footer-bottom-center">
+                <p class="footer-copy">Copyright &copy; 2011 Guru Integrated Services India Pvt Ltd. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
 
-    <!-- WhatsApp -->
+    <!-- WhatsApp Floating Widget -->
     <div class="whatsapp_chatbot_container">
         <div class="whatsapp_chatbox">
             <div class="whatsapp_header">
-                <div class="whatsapp_profile_img"><img src="assets/wa_logo.jpg" width="100%"></div>
+                <div class="whatsapp_profile_img"><img src="assets/wa_logo.webp" width="100%" alt="Guru WhatsApp"></div>
                 <div class="whatsapp_profile_name">
                     <p>Guru Integrated Services</p>
                 </div>
@@ -654,68 +576,137 @@
             </div>
             <div class="whatsapp_body">
                 <div class="text_box">
-                    <p>Hi! How can we Assist You ?</p><span>11.58</span>
+                    <p>Hi! How can we assist you today?</p><span>Online</span>
                 </div>
-                <div class="whatsapp_send"><input type="text" id="whatsapp_input"><button id="wa_send"><img
-                            src="assets/wa_send.png" width="15"></button></div>
+                <div class="whatsapp_send">
+                    <input type="text" id="whatsapp_input" placeholder="Type a message...">
+                    <button id="wa_send" aria-label="Send message"><img src="assets/wa_send.webp" width="15" alt="Send"></button>
+                </div>
             </div>
         </div>
-        <div class="whatsapp_logo">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0,0,256,256" width="30" height="30" fill-rule="nonzero">
-                <g fill="#ffffff" fill-rule="nonzero" stroke="none" stroke-width="1" stroke-linecap="butt"
-                    stroke-linejoin="miter" stroke-miterlimit="10" stroke-dasharray="" stroke-dashoffset="0"
-                    font-family="none" font-weight="none" font-size="none" text-anchor="none"
-                    style="mix-blend-mode:normal">
-                    <g transform="scale(5.12,5.12)">
-                        <path
-                            d="M25,2c-12.69047,0 -23,10.30953 -23,23c0,4.0791 1.11869,7.88588 2.98438,11.20898l-2.94727,10.52148c-0.09582,0.34262 -0.00241,0.71035 0.24531,0.96571c0.24772,0.25536 0.61244,0.35989 0.95781,0.27452l10.9707,-2.71875c3.22369,1.72098 6.88165,2.74805 10.78906,2.74805c12.69047,0 23,-10.30953 23,-23c0,-12.69047 -10.30953,-23 -23,-23zM25,4c11.60953,0 21,9.39047 21,21c0,11.60953 -9.39047,21 -21,21c-3.72198,0 -7.20788,-0.97037 -10.23828,-2.66602c-0.22164,-0.12385 -0.48208,-0.15876 -0.72852,-0.09766l-9.60742,2.38086l2.57617,-9.19141c0.07449,-0.26248 0.03851,-0.54399 -0.09961,-0.7793c-1.84166,-3.12289 -2.90234,-6.75638 -2.90234,-10.64648c0,-11.60953 9.39047,-21 21,-21z">
-                        </path>
-                    </g>
-                </g>
-            </svg>
+        <div class="whatsapp_logo" aria-label="Open WhatsApp chat">
+            <i class="fa-brands fa-whatsapp" style="font-size:30px;color:#ffffff;"></i>
         </div>
     </div>
 
+    <!-- Interactive Homepage Scripts -->
     <script>
-        var wa_msg = document.querySelector('#whatsapp_input');
-        var wa_send = document.querySelector('#wa_send');
-        wa_send.addEventListener('click', () => {
-            var message = wa_msg.value;
-            var whatsappLink = 'https://wa.me/+919176512434?text=' + message;
-            window.open(whatsappLink, '_blank');
-            wa_msg.value = "";
-        });
-        $(".whatsapp_chatbox").hide();
-        $(".whatsapp_logo").click(() => $(".whatsapp_chatbox").slideToggle());
-        $(".wa_close").click(() => $(".whatsapp_chatbox").slideToggle());
-    </script>
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            const counters = document.querySelectorAll(".counter");
-            const observer = new IntersectionObserver((entries, observer) => {
+        (function () {
+            // 1. WhatsApp chatbox
+            const waMsg = document.querySelector('#whatsapp_input');
+            const waSend = document.querySelector('#wa_send');
+            if (waSend && waMsg) {
+                waSend.addEventListener('click', () => {
+                    const text = encodeURIComponent(waMsg.value.trim());
+                    window.open('https://wa.me/+919176512434?text=' + text, '_blank');
+                    waMsg.value = '';
+                });
+            }
+            if (window.$) {
+                $(".whatsapp_chatbox").hide();
+                $(".whatsapp_logo").click(() => $(".whatsapp_chatbox").slideToggle());
+                $(".wa_close").click(() => $(".whatsapp_chatbox").slideToggle());
+            }
+
+            // 2. Build repeating SVG leaf marquees
+            const leafSVG = '<svg viewBox="0 0 88 42" xmlns="http://www.w3.org/2000/svg"><path d="M4 38C4 16 26 4 84 4C84 26 62 38 4 38Z"/></svg>';
+            ['limeLeafTrack', 'darkLeafTrack'].forEach(id => {
+                const track = document.getElementById(id);
+                if (track) track.innerHTML = leafSVG.repeat(36);
+            });
+
+            // 3. Word-by-word scroll-triggered opacity reveal
+            const heading = document.getElementById('revealHeading');
+            if (heading) {
+                const words = heading.textContent.trim().split(/\s+/);
+                heading.innerHTML = words.map(w => `<span class="rw">${w}</span>`).join(' ');
+                const wordEls = heading.querySelectorAll('.rw');
+
+                function updateWords() {
+                    const rect = heading.getBoundingClientRect();
+                    const vh = window.innerHeight || document.documentElement.clientHeight;
+                    const progress = Math.min(1, Math.max(0, (vh * 0.88 - rect.top) / (vh * 0.55)));
+                    const litCount = Math.round(progress * wordEls.length);
+                    wordEls.forEach((el, idx) => {
+                        el.classList.toggle('lit', idx < litCount);
+                    });
+                }
+                window.addEventListener('scroll', updateWords, { passive: true });
+                updateWords();
+            }
+
+            // 4. General section reveal observer
+            const reveals = document.querySelectorAll('.g-reveal');
+            const revealObs = new IntersectionObserver((entries, obs) => {
                 entries.forEach(entry => {
                     if (entry.isIntersecting) {
-                        let target = entry.target;
-                        let targetValue = parseInt(target.getAttribute("data-target"));
-                        let speed = Math.ceil(targetValue / 100);
-                        let updateCounter = () => {
-                            let currentValue = parseInt(target.innerText.replace(/\D/g, "")) || 0;
-                            if (currentValue < targetValue) {
-                                target.innerText = currentValue + speed + "+";
-                                setTimeout(updateCounter, 30);
-                            } else {
-                                target.innerText = targetValue + "+";
-                            }
-                        };
-                        updateCounter();
-                        observer.unobserve(target);
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
                     }
                 });
-            }, { threshold: 0.5 });
-            counters.forEach(counter => observer.observe(counter));
-        });
+            }, { threshold: 0.12 });
+            reveals.forEach(el => revealObs.observe(el));
+
+            // 5. Kinetic "We visit. / understand. / innovate. / maintain." switcher
+            const wePrefix = document.querySelector('.we-prefix');
+            const verbs = document.querySelectorAll('#weVerbs .we-verb');
+            const copies = document.querySelectorAll('#weCopies .we-copy');
+            let currentStep = 0;
+            let verbTimer;
+
+            function alignPrefix(idx) {
+                if (!wePrefix || !verbs[idx]) return;
+                wePrefix.style.transform = 'translateY(' + verbs[idx].offsetTop + 'px)';
+            }
+
+            function setStep(idx) {
+                currentStep = idx;
+                verbs.forEach((v, i) => v.classList.toggle('active', i === idx));
+                copies.forEach((c, i) => c.classList.toggle('active', i === idx));
+                alignPrefix(idx);
+            }
+
+            function startCycle() {
+                clearInterval(verbTimer);
+                verbTimer = setInterval(() => {
+                    setStep((currentStep + 1) % verbs.length);
+                }, 4000);
+            }
+
+            verbs.forEach((v, idx) => {
+                v.addEventListener('mouseenter', () => { setStep(idx); startCycle(); });
+                v.addEventListener('click', () => { setStep(idx); startCycle(); });
+            });
+            window.addEventListener('resize', () => alignPrefix(currentStep));
+            if (verbs.length) {
+                alignPrefix(0);
+                startCycle();
+            }
+
+            // 6. Animated impact counters
+            const counters = document.querySelectorAll('.counter');
+            const counterObs = new IntersectionObserver((entries, obs) => {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) return;
+                    const el = entry.target;
+                    const target = parseInt(el.getAttribute('data-target'), 10);
+                    const duration = 1200;
+                    const start = performance.now();
+
+                    function tick(now) {
+                        const pct = Math.min(1, (now - start) / duration);
+                        const eased = 1 - Math.pow(1 - pct, 3);
+                        const val = Math.round(eased * target);
+                        el.textContent = val.toLocaleString('en-IN') + '+';
+                        if (pct < 1) requestAnimationFrame(tick);
+                    }
+                    requestAnimationFrame(tick);
+                    obs.unobserve(el);
+                });
+            }, { threshold: 0.4 });
+            counters.forEach(c => counterObs.observe(c));
+        })();
     </script>
 </body>
 
 </html>
-
