@@ -25,7 +25,7 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="style.css?v=8">
-    <link rel="stylesheet" href="home.css?v=5">
+    <link rel="stylesheet" href="home.css?v=6">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -609,7 +609,7 @@
             }
 
             // 2. Build repeating SVG leaf marquees
-            const leafSVG = '<svg viewBox="0 0 88 42" xmlns="http://www.w3.org/2000/svg"><path d="M4 38C4 16 26 4 84 4C84 26 62 38 4 38Z"/></svg>';
+            const leafSVG = '<svg viewBox="0 0 88 42" xmlns="http://www.w3.org/2000/svg"><path class="leaf-body" d="M4 38C4 16 26 4 84 4C84 26 62 38 4 38Z"/><path class="leaf-vein" d="M10 34C28 24 50 15 76 7"/></svg>';
             ['limeLeafTrack', 'darkLeafTrack'].forEach(id => {
                 const track = document.getElementById(id);
                 if (track) track.innerHTML = leafSVG.repeat(36);

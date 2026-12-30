@@ -677,10 +677,12 @@ body.about-page img { max-width: 100%; }
 }
 
 /* future node */
-.timeline-item.timeline-future { width: 50%; left: 50% !important; padding: 0 0 10px 44px; text-align: left; }
+.timeline-item.timeline-future { width: 50%; left: 0 !important; padding: 0 44px 10px 0 !important; text-align: right; }
 
 .timeline-item.timeline-future .timeline-dot,
 .future-dot {
+    left: auto !important;
+    right: -9px !important;
     border-color: #fbbf24;
     box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.18);
 }
